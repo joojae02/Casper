@@ -86,17 +86,17 @@ into the {body} tag of the default.hbs template --}}
         {{content}}
     </section>
 
-    {{#if comments}}
+    {{!-- {{#if comments}}
         <section class="article-comments gh-canvas">
             {{comments}}
         </section>
-    {{/if}}
+    {{/if}} --}}
 
 </article>
 </main>
 
 {{!-- A signup call to action is displayed here, unless viewed as a logged-in member --}}
-{{#if @site.members_enabled}}
+{{!-- {{#if @site.members_enabled}}
 {{#unless @member}}
 {{#unless @site.comments_enabled}}
 {{#if access}}
@@ -112,7 +112,7 @@ into the {body} tag of the default.hbs template --}}
 {{/if}}
 {{/unless}}
 {{/unless}}
-{{/if}}
+{{/if}} --}}
 
 
 {{!-- Read more links, just above the footer --}}
